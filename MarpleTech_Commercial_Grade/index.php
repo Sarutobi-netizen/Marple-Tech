@@ -1,0 +1,1 @@
+<?php ?><!DOCTYPE html><html><head><title>Marple Tech</title><link rel="stylesheet" href="assets/css/style.css"></head><body><header><h1>Marple Tech</h1></header><main><h2>Commercial-Grade Starter</h2><p>Production structure with PHP/MySQL backend.</p></main><script src="assets/js/app.js"></script></body></html>

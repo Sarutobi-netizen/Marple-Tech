@@ -1,0 +1,1 @@
+<?php require 'config/db.php'; if($_POST){$stmt=$pdo->prepare('INSERT INTO inquiries(name,email,message) VALUES(?,?,?)');$stmt->execute([$_POST['name'],$_POST['email'],$_POST['message']]);} ?><form method="post"><input name="name"><input name="email"><textarea name="message"></textarea><button>Send</button></form>
